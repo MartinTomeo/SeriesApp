@@ -7,7 +7,7 @@ import kotlinx.android.parcel.Parcelize
 @Parcelize
 data class Network(
     val country: Country?,
-    val id: String?,
+    val id: Int?,
     val name: String?,
     val officialSite: String?
 ) : Parcelable

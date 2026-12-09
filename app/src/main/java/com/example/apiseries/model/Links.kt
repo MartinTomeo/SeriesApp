@@ -5,6 +5,6 @@ import kotlinx.android.parcel.Parcelize
 
 @Parcelize
 data class Links(
-    val previousepisode: Previousepisode?,
+    val previousepisode: PreviousEpisode?,
     val self: Self?
 ) : Parcelable

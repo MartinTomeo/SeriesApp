@@ -1,3 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">ApiSeries</string>
+
+    <string name="app_name">SeriesApp</string>
+    <string name="brand_title">series-app</string>
+
+    <!-- Search screen -->
+    <string name="discover_title">Discover</string>
+    <string name="discover_subtitle">Find your next favorite TV show.</string>
+    <string name="search_hint">Search TV shows</string>
+    <string name="recent_searches">Recent searches</string>
+    <string name="explore_results">Explore results</string>
+
+    <!-- Results screen -->
+    <string name="results_title">Search results</string>
+    <string name="results_subtitle">Explore matching TV shows.</string>
+
+    <!-- Details screen -->
+    <string name="overview">Overview</string>
+    <string name="show_information">Show information</string>
+
+    <!-- Navigation -->
+    <string name="go_back">Go back</string>
+    <string name="ok">OK</string>
+
+    <!-- Error messages -->
+    <string name="error_title">Error</string>
+    <string name="no_search_results">No search results available</string>
+
+    <!-- Fallback values -->
+    <string name="unknown">Unknown</string>
+    <string name="unknown_title">Unknown title</string>
+    <string name="unknown_year">Unknown year</string>
+    <string name="unknown_language">Unknown language</string>
+    <string name="unknown_status">Unknown status</string>
+    <string name="no_genres">No genres available</string>
+    <string name="not_rated">Not rated</string>
+    <string name="no_description">No description available</string>
+    <string name="not_available">Not available</string>
+
+    <!-- Formatted values -->
+    <string name="show_metadata">%1$s · %2$s</string>
+    <string name="show_rating">%1$s / 10</string>
+    <string name="show_premiere">Premiere: %1$s</string>
+    <string name="show_ended">Ended: %1$s</string>
+    <string name="show_language">Language: %1$s</string>
+    <string name="show_status">Status: %1$s</string>
+    <string name="show_type">Type: %1$s</string>
+
 </resources>

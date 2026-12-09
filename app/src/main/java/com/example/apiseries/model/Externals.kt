@@ -6,6 +6,6 @@ import kotlinx.android.parcel.Parcelize
 @Parcelize
 data class Externals(
     val imdb: String?,
-    val thetvdb: String?,
-    val tvrage: String?
+    val thetvdb: Int?,
+    val tvrage: Int?
 ) : Parcelable
